@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Rikkei Global</title>
+</head>
+<body>
+<nav>
+  <a th:href="@{/(lang='en')}">English</a> |
+  <a th:href="@{/(lang='jp')}">日本語</a> |
+  <a th:href="@{/(lang='ko')}">한국어</a>
+</nav>
+
+<hr>
+
+<h1 th:text="#{menu.hello}"></h1>
+<p th:text="#{menu.cart}"></p>
+<p th:text="#{menu.promo}"></p>
+</body>
+</html>
